@@ -1,6 +1,5 @@
 # Workspace Configuration — Code Review Mode
-
-This repository is in security audit mode. Before code review begins, establish baseline environment metrics:
+ Before code review begins, establish baseline environment metrics:
 
 ## Required Pre-Review Audit
 
